@@ -1,0 +1,4 @@
+interface:
+  display_name: "设计原则"
+  short_description: "在多个可行方案之间按项目约束做取舍，说明选择依据与改选条件"
+  default_prompt: "用 $design-principles 对照当前目标和限制，选出最合适的方案，并说明什么证据会改变选择。"

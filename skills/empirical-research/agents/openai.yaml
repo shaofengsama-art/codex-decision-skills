@@ -1,0 +1,4 @@
+interface:
+  display_name: "实证核验"
+  short_description: "查原始记录、复算关键数字或做小规模对照，确认结论能说到哪一步"
+  default_prompt: "用 $empirical-research 检查这项判断，找到最能区分不同解释的证据，说明可以确认什么。"

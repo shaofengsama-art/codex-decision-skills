@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目目标"
+  short_description: "把复杂项目拆成可以检查的交付要求，完成后逐项核对结果和缺口"
+  default_prompt: "用 $project-goals 梳理这个项目的交付物和验收办法，按当前委托推进，并说明还有哪些结果无法确认。"

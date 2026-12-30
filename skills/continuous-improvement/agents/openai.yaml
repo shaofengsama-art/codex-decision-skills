@@ -1,0 +1,4 @@
+interface:
+  display_name: "持续改进"
+  short_description: "复盘返工原因，验证改法是否有效，区分本次纠正和长期规则"
+  default_prompt: "用 $continuous-improvement 复盘这次返工，给出能验证的防错办法，先把长期规则写成建议。"
